@@ -7,7 +7,7 @@ use percent_encoding::{percent_encode, AsciiSet, NON_ALPHANUMERIC};
 use std::collections::HashMap;
 use url::form_urlencoded;
 
-use rand::Rng;
+use rand::RngExt;
 
 /// URL for requesting tokens
 pub(crate) const REQUEST_TOKEN_URL: &str = "https://launchpad.net/+request-token";
