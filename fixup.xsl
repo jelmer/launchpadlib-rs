@@ -193,7 +193,8 @@
              project_group_link translation_focus_link
              translationgroup_link commercial_subscription_link
              freshmeat_project sourceforge_project remote_product
-             reviewer_whiteboard license_info programming_language"/>
+             reviewer_whiteboard license_info programming_language
+             description date_next_suggest_packaging security_contact"/>
     <fix:param required="false"
       reps="project_group-full"
       names="homepage_url wiki_url driver_link bug_tracker_link
@@ -329,7 +330,7 @@
     <!-- Fields that are redacted for anonymous or unprivileged users -->
     <fix:param type="launchpadlib::types::MaybeRedacted&lt;bool&gt;"
       reps="project-full"
-      names="project_reviewed license_approved"/>
+      names="project_reviewed license_approved is_permitted"/>
     <fix:param type="launchpadlib::types::MaybeRedacted&lt;i32&gt;"
       reps="person-full team-full"
       names="id"/>
