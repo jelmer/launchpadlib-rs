@@ -26925,7 +26925,7 @@ Bugs are tracked
 </wadl:doc>
         
       </wadl:param>
-      <wadl:param style="plain" required="true" name="date_next_suggest_packaging" path="$['date_next_suggest_packaging']" type="xsd:dateTime">
+      <wadl:param style="plain" required="false" name="date_next_suggest_packaging" path="$['date_next_suggest_packaging']" type="xsd:dateTime">
         <wadl:doc xmlns="http://www.w3.org/1999/xhtml">
 <p>Next suggest packaging date</p>
 <p>Obsolete. The date to resume Ubuntu package suggestions.</p>
@@ -26933,7 +26933,7 @@ Bugs are tracked
 </wadl:doc>
         
       </wadl:param>
-      <wadl:param style="plain" required="true" name="description" path="$['description']">
+      <wadl:param style="plain" required="false" name="description" path="$['description']">
         <wadl:doc xmlns="http://www.w3.org/1999/xhtml">
 <p>Description</p>
 <p>Details about the project's work, highlights, goals, and how to contribute. Use plain text, paragraphs are preserved and URLs are linked in pages. Don't repeat the Summary.</p>
@@ -27015,7 +27015,7 @@ the <a class="rst-reference external" href="http://" target="_top">http://</a></
         <wadl:option value="Proprietary"/>
         <wadl:option value="Embargoed"/>
       </wadl:param>
-      <wadl:param style="plain" required="true" name="is_permitted" path="$['is_permitted']">
+      <wadl:param style="plain" required="true" name="is_permitted" path="$['is_permitted']" type="launchpadlib::types::MaybeRedacted&lt;bool&gt;">
         <wadl:doc xmlns="http://www.w3.org/1999/xhtml">
 <p>Is Permitted</p>
 <p>Whether the project's licensing qualifies for free hosting or the project has an up-to-date subscription.</p>
